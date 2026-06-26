@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIM Sports Committee - Empower. Compete. Inspire.</title>
+  <meta name="description" content="Welcome to the Sports Committee of Bharathidasan Institute of Management (BIM). Fostering leadership, teamwork, discipline, and excellence through sports.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/premium.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="loader-content">
+      <img src="assets/img/logo/sports-logo.png" alt="BIM Sports Loader" class="loader-logo">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- Header Nav -->
+  <header class="main-header">
+    <div class="nav-container">
+      <!-- Sports logo - far left -->
+      <a href="index.html" class="nav-logo nav-logo--left">
+        <img src="assets/img/logo/sports-logo.png" alt="Sports Committee Logo">
+      </a>
+
+      <!-- Nav links - center -->
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="members.html" class="nav-link">Members</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+      </nav>
+
+      <!-- BIM logo - far right -->
+      <a href="index.html" class="nav-logo nav-logo--right">
+        <img src="assets/img/logo/bim-logo.png" alt="BIM Logo">
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" style="min-height: 100vh; display: flex; align-items: center; padding-top: calc(var(--nav-height) + 2rem); z-index: 1;">
+    <div class="bg-glow-radial" style="top: -10%; right: -5%;"></div>
+    <div class="bg-glow-radial" style="bottom: -10%; left: -10%; background: radial-gradient(circle, var(--secondary-glow) 0%, rgba(7,7,9,0) 70%);"></div>
+    <div class="bg-grid-overlay"></div>
+    
+    <!-- Dynamic Diagonal Shapes -->
+    <div style="position: absolute; right: -10%; bottom: 0; width: 60%; height: 100%; background: linear-gradient(135deg, rgba(229,9,20,0.03) 0%, rgba(255,159,10,0.01) 100%); clip-path: polygon(25% 0, 100% 0, 100% 100%, 0% 100%); z-index: 0; pointer-events: none;"></div>
+
+    <div style="max-width: 1400px; margin: 0 auto; width: 100%; position: relative; z-index: 2; padding: 0 2rem; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 4rem; align-items: center;">
+      <div>
+        <div class="tag-label" style="margin-bottom: 2rem;">BIM Sports Club</div>
+        <h1 class="title-huge text-gradient" style="margin-bottom: 2rem;">
+          Empower.<br>
+          Compete.<br>
+          <span class="text-gradient-primary">Inspire.</span>
+        </h1>
+        <p class="subtitle-hero" style="margin-bottom: 3rem; line-height: 1.8;">
+          Welcome to the Sports Committee of Bharathidasan Institute of Management, where passion meets performance, teamwork builds leaders, and every game creates lasting memories.
+        </p>
+        <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+          <a href="#about-preview" class="btn-premium btn-fill">Explore Committee <i class="fas fa-chevron-right"></i></a>
+          <a href="events.html" class="btn-premium btn-outline">View Events <i class="far fa-calendar-alt"></i></a>
+        </div>
+      </div>
+      <div style="display: flex; justify-content: center; position: relative;" class="reveal">
+        <!-- Frame representing action -->
+        <div style="width: 100%; max-width: 420px; aspect-ratio: 1; border-radius: 24px; border: 1px solid var(--border-light); background: linear-gradient(135deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0.005) 100%); padding: 3rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 30px 60px rgba(0,0,0,0.4); overflow: hidden; position: relative;">
+          <div style="position: absolute; inset: 0; background: radial-gradient(circle at bottom right, rgba(229,9,20,0.08) 0%, transparent 60%); z-index: 0;"></div>
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; z-index: 1;">
+            <i class="fas fa-trophy" style="font-size: 3.5rem; color: var(--secondary); filter: drop-shadow(0 0 15px var(--secondary-glow));"></i>
+            <span style="font-family: var(--font-condensed); font-weight: 800; font-size: 2.5rem; color: rgba(255,255,255,0.08);">BIM</span>
+          </div>
+          <div style="z-index: 1;">
+            <h3 style="font-family: var(--font-display); font-size: 2rem; font-weight: 800; text-transform: uppercase; line-height: 1.1; margin-bottom: 1rem;">WIN FROM WITHIN</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6;">At BIM, sports are not just recreational; they are woven into our identity. We build resilience, develop strategic logic, and instill a championship mindset.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview Section -->
+  <section id="about-preview" style="background-color: #0b0b0f; border-top: 1px solid var(--border-light);">
+    <div class="bg-glow-radial" style="bottom: -20%; right: -10%; width: 600px; height: 600px;"></div>
+    <div style="max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; position: relative; z-index: 1;">
+      
+      <div class="reveal">
+        <div style="position: relative; width: 100%; aspect-ratio: 1.2; border-radius: 16px; border: 1px solid var(--border-light); background: linear-gradient(135deg, rgba(255,255,255,0.02) 0%, rgba(255,255,255,0.005) 100%); overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+          <!-- Styled graphic showing athletic drive -->
+          <div style="position: absolute; inset: 0; background: radial-gradient(circle at center, rgba(229, 9, 20, 0.12) 0%, transparent 70%);"></div>
+          <div style="position: absolute; width: 80%; height: 80%; border: 1px dashed rgba(255, 159, 10, 0.2); border-radius: 50%; animation: spin-clockwise 25s linear infinite;"></div>
+          <div style="position: absolute; width: 60%; height: 60%; border: 1px dashed rgba(229, 9, 20, 0.25); border-radius: 50%; animation: spin-counter-clockwise 15s linear infinite;"></div>
+          <div style="z-index: 2; text-align: center;">
+            <div style="font-size: 5rem; line-height: 1; filter: drop-shadow(0 0 20px var(--primary-glow-strong)); color: var(--primary);"><i class="fas fa-shield-halved"></i></div>
+            <h4 style="font-family: var(--font-display); font-size: 1.5rem; text-transform: uppercase; margin-top: 1.5rem; letter-spacing: 1px;">SPORTS COMMITTEE</h4>
+            <p style="font-family: var(--font-condensed); color: var(--secondary); letter-spacing: 2px; font-weight: 700;">TRICHY, INDIA</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="reveal">
+        <div class="tag-label" style="margin-bottom: 1.5rem;">Who We Are</div>
+        <h2 class="title-section" style="margin-bottom: 2rem;">ESTABLISHED FOR <span class="text-gradient-primary">LEADERSHIP & SPORTSMANSHIP</span></h2>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.8;">
+          The Sports Committee of Bharathidasan Institute of Management is the spark that fuels the athletic energy on campus. We promote physical fitness, teamwork, discipline, leadership, and student engagement through diverse sports tournaments and recreational activities.
+        </p>
+        <p style="color: var(--text-secondary); margin-bottom: 2.5rem; font-size: 1.05rem; line-height: 1.8;">
+          We believe that learning extends far beyond classroom lectures. The strategic calls on the football pitch, the split-second decisions on the basketball court, and the perseverance shown in track events are key factors in shaping the future corporate leaders of India.
+        </p>
+        <a href="about.html" class="btn-premium btn-fill">Read Our Story <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Sports Matter Section -->
+  <section style="background-color: var(--bg-dark); border-top: 1px solid var(--border-light);">
+    <div style="max-width: 1400px; margin: 0 auto; position: relative;">
+      <div class="section-header reveal">
+        <div class="tag-label" style="margin-bottom: 1.5rem;">The Impact</div>
+        <h2 class="title-section">WHY <span class="text-gradient-primary">SPORTS MATTER</span> AT BIM</h2>
+      </div>
+
+      <div class="premium-grid-3">
+        
+        <div class="glass-card reveal">
+          <div class="card-icon"><i class="fas fa-crown"></i></div>
+          <h3 class="title-card">Leadership</h3>
+          <p>Captaining a squad, managing on-field pressures, and making pivotal decisions under extreme constraints forge real-world leadership qualities.</p>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="card-icon"><i class="fas fa-users-viewfinder"></i></div>
+          <h3 class="title-card">Teamwork</h3>
+          <p>Collaborating seamlessly with peers, understanding individual strengths, and prioritizing team success over individual glory.</p>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="card-icon"><i class="fas fa-bullseye"></i></div>
+          <h3 class="title-card">Discipline</h3>
+          <p>Adhering to strict schedules, training consistently, respecting rules, and learning the value of grit, patience, and practice.</p>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="card-icon"><i class="fas fa-heart-pulse"></i></div>
+          <h3 class="title-card">Physical Fitness</h3>
+          <p>Maintaining high physical stamina and endurance, building athletic strength, and instilling health habits that last a lifetime.</p>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="card-icon"><i class="fas fa-brain"></i></div>
+          <h3 class="title-card">Mental Well-being</h3>
+          <p>Managing academic and professional stress, developing cognitive resilience, and gaining mental clarity through active physical play.</p>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="card-icon"><i class="fas fa-clock"></i></div>
+          <h3 class="title-card">Time Management</h3>
+          <p>Balancing rigorous MBA curriculums, committee meetings, and athletic schedules teaches excellent productivity habits.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Committee Highlights Counters Section -->
+  <section class="highlights-bar">
+    <div class="highlights-container">
+      
+      <div class="counter-item">
+        <div class="counter-number" data-target="15" data-suffix="+">0+</div>
+        <div class="counter-label">Annual Events</div>
+      </div>
+
+      <div class="counter-item">
+        <div class="counter-number" data-target="600" data-suffix="+">0+</div>
+        <div class="counter-label">Student Participants</div>
+      </div>
+
+      <div class="counter-item">
+        <div class="counter-number" data-target="24" data-suffix="">0</div>
+        <div class="counter-label">Committee Members</div>
+      </div>
+
+      <div class="counter-item">
+        <div class="counter-number" data-target="8" data-suffix="+">0+</div>
+        <div class="counter-label">Championships</div>
+      </div>
+
+      <div class="counter-item">
+        <div class="counter-number" data-target="12" data-suffix="+">0+</div>
+        <div class="counter-label">Sports Conducted</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Featured Sports Section -->
+  <section style="background-color: #0b0b0f;">
+    <div style="max-width: 1400px; margin: 0 auto; position: relative;">
+      <div class="section-header reveal" style="text-align: center; margin-left: auto; margin-right: auto;">
+        <div class="tag-label" style="margin-bottom: 1.5rem; justify-content: center;">Our Disciplines</div>
+        <h2 class="title-section">FEATURED <span class="text-gradient-primary">SPORTS</span></h2>
+      </div>
+
+      <div class="sports-grid">
+        
+        <div class="sport-card reveal">
+          <div class="sport-card-img-wrap">
+            <!-- Simulated premium aesthetic visual -->
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #1b1613 0%, #301f14 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem;">🏏</div>
+            <div class="sport-card-overlay"></div>
+          </div>
+          <span class="sport-badge">Cricket</span>
+          <div class="sport-card-body">
+            <h3>BIM Premier League</h3>
+            <p>Our marquee T20 cricket tournament. Heavy hits, electric fielding, and massive crowd support under stadium-grade floodlights.</p>
+            <a href="events.html" class="sport-card-link">View Tournament Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="sport-card reveal">
+          <div class="sport-card-img-wrap">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #121915 0%, #153020 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem;">⚽</div>
+            <div class="sport-card-overlay"></div>
+          </div>
+          <span class="sport-badge">Football</span>
+          <div class="sport-card-body">
+            <h3>BIM Football League</h3>
+            <p>High-tempo, fast-passing soccer action on the main grounds. Where tactical formations and individual wizardry meet.</p>
+            <a href="events.html" class="sport-card-link">View Tournament Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="sport-card reveal">
+          <div class="sport-card-img-wrap">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #16121b 0%, #221430 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem;">🏐</div>
+            <div class="sport-card-overlay"></div>
+          </div>
+          <span class="sport-badge">Volleyball</span>
+          <div class="sport-card-body">
+            <h3>Volleyball Championship</h3>
+            <p>Spikes, blocks, and dive saves. Intensity runs high on the sand courts in a round-robin department format.</p>
+            <a href="events.html" class="sport-card-link">View Tournament Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="sport-card reveal">
+          <div class="sport-card-img-wrap">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #1d1810 0%, #3a2a12 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem;">🏀</div>
+            <div class="sport-card-overlay"></div>
+          </div>
+          <span class="sport-badge">Basketball</span>
+          <div class="sport-card-body">
+            <h3>Hoopstar League</h3>
+            <p>Fast-breaks, three-pointers, and tight man-to-man defense. An high-energy sport calling for swift agility.</p>
+            <a href="events.html" class="sport-card-link">View Tournament Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="sport-card reveal">
+          <div class="sport-card-img-wrap">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #111a1d 0%, #152d35 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem;">🏸</div>
+            <div class="sport-card-overlay"></div>
+          </div>
+          <span class="sport-badge">Badminton</span>
+          <div class="sport-card-body">
+            <h3>Smash & Drop Open</h3>
+            <p>Fast reflexes and precise drop shots define our indoor badminton matches. Highly contested singles and doubles.</p>
+            <a href="events.html" class="sport-card-link">View Tournament Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="sport-card reveal">
+          <div class="sport-card-img-wrap">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #1a1111 0%, #301515 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem;">🏃</div>
+            <div class="sport-card-overlay"></div>
+          </div>
+          <span class="sport-badge">Athletics</span>
+          <div class="sport-card-body">
+            <h3>Annual Athletics Meet</h3>
+            <p>Testing speed, bounds, and throws. Sprinting down the track, shotput, long jumps, and the epic 4x100m relays.</p>
+            <a href="events.html" class="sport-card-link">View Tournament Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="sport-card reveal">
+          <div class="sport-card-img-wrap">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #13141b 0%, #171c30 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem;">🏓</div>
+            <div class="sport-card-overlay"></div>
+          </div>
+          <span class="sport-badge">Table Tennis</span>
+          <div class="sport-card-body">
+            <h3>Ping Pong Arena</h3>
+            <p>Lightning reflexes and spin control. The table tennis court is a place of absolute focus and high speed exchanges.</p>
+            <a href="events.html" class="sport-card-link">View Tournament Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="sport-card reveal">
+          <div class="sport-card-img-wrap">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #1b1317 0%, #301726 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem;">♟️</div>
+            <div class="sport-card-overlay"></div>
+          </div>
+          <span class="sport-badge">Chess</span>
+          <div class="sport-card-body">
+            <h3>Grandmaster Blitz</h3>
+            <p>A battle of tactical minds. Chess tournament featuring intense speed limits, calculated sacrifices, and checkmates.</p>
+            <a href="events.html" class="sport-card-link">View Tournament Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="sport-card reveal">
+          <div class="sport-card-img-wrap">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #11161a 0%, #15222d 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem;">🎯</div>
+            <div class="sport-card-overlay"></div>
+          </div>
+          <span class="sport-badge">Indoor Games</span>
+          <div class="sport-card-body">
+            <h3>Recreational Festival</h3>
+            <p>Carrom tournaments, darts, and foosball fests designed to build recreational interactions and strategic joy.</p>
+            <a href="events.html" class="sport-card-link">View Tournament Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section" style="background-color: var(--bg-dark); border-top: 1px solid var(--border-light);">
+    <div class="bg-glow-radial" style="top: 20%; left: 10%; width: 500px; height: 500px; background: radial-gradient(circle, var(--primary-glow) 0%, rgba(7,7,9,0) 70%);"></div>
+    
+    <div style="max-width: 1400px; margin: 0 auto; position: relative;">
+      <div class="section-header reveal" style="text-align: center; margin-left: auto; margin-right: auto;">
+        <div class="tag-label" style="margin-bottom: 1.5rem; justify-content: center;">Student Voices</div>
+        <h2 class="title-section">WHAT OUR <span class="text-gradient-primary">ATHLETES SAY</span></h2>
+      </div>
+
+      <div class="testimonials-carousel reveal">
+        
+        <!-- Slide 1 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="testimonial-text">
+            "Playing in the BIM Cricket Premier League was the highlight of my first year. The atmosphere under the floodlights, the cheer from the crowd, and the absolute focus of the teams made it feel like a professional tournament. It taught me how to handle pressure and work under stress."
+          </p>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Rohit Sharma</span>
+            <span class="testimonial-role">MBA Class of 2026</span>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="testimonial-slide" style="display: none;">
+          <div class="testimonial-quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="testimonial-text">
+            "The Sports Committee does an outstanding job coordinating multiple tournaments while balancing a hectic academic workload. Organizing these matches gave me hands-on project management experience that classroom case studies simply cannot replicate."
+          </p>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Sneha Srinivasan</span>
+            <span class="testimonial-role">MBA Class of 2025</span>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="testimonial-slide" style="display: none;">
+          <div class="testimonial-quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="testimonial-text">
+            "Badminton doubles at BIM showed me how crucial sync and communication are. A sport teaches you to respect your partner's space and cover their gaps. It is a lesson in teamwork that translates directly into team assignments and group projects."
+          </p>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Abhinav Mukund</span>
+            <span class="testimonial-role">MBA Class of 2026</span>
+          </div>
+        </div>
+
+        <!-- Navigation Dots -->
+        <div class="carousel-nav">
+          <button class="carousel-dot active" aria-label="Slide 1"></button>
+          <button class="carousel-dot" aria-label="Slide 2"></button>
+          <button class="carousel-dot" aria-label="Slide 3"></button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Parallax/Full Quote Banner Section -->
+  <section class="quote-banner">
+    <div class="quote-banner-content reveal">
+      <i class="fas fa-quote-right" style="font-size: 3rem; color: var(--primary); opacity: 0.2; margin-bottom: 2rem; display: inline-block;"></i>
+      <h2>"Gold medals aren't really made of gold. They're made of sweat, determination, and a hard-to-find alloy called guts."</h2>
+      <p>— Dan Gable, Olympic Champion</p>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section style="background-color: var(--bg-dark); padding: 6rem 2rem;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <div class="cta-banner reveal">
+        <div class="cta-banner-content">
+          <h2>GET IN THE <span class="text-gradient-primary">GAME!</span></h2>
+          <p>
+            Whether you are a seasoned national-level athlete or a beginner looking to pick up a racket, the BIM Sports Committee welcomes you. Participate, compete, volunteer, and push your limits.
+          </p>
+          <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+            <a href="events.html" class="btn-premium btn-fill">See Active Events <i class="fas fa-calendar-check"></i></a>
+            <a href="about.html" class="btn-premium btn-outline">Learn Committee Mission <i class="fas fa-info-circle"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Unified Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      
+      <div class="footer-info">
+        <div class="footer-tagline">BIM SPORTS COMMITTEE</div>
+        <p class="footer-desc">
+          Inspiring and enabling sportsmanship, leadership, and athletic excellence at Bharathidasan Institute of Management.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="index.html" class="footer-link"><i class="fas fa-caret-right" style="margin-right: 8px;"></i> Home</a>
+          <a href="about.html" class="footer-link"><i class="fas fa-caret-right" style="margin-right: 8px;"></i> About Us</a>
+          <a href="members.html" class="footer-link"><i class="fas fa-caret-right" style="margin-right: 8px;"></i> Members</a>
+          <a href="events.html" class="footer-link"><i class="fas fa-caret-right" style="margin-right: 8px;"></i> Events</a>
+          <a href="gallery.html" class="footer-link"><i class="fas fa-caret-right" style="margin-right: 8px;"></i> Gallery</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Sports</h4>
+        <div class="footer-links">
+          <a href="events.html" class="footer-link">Cricket League</a>
+          <a href="events.html" class="footer-link">Football Arena</a>
+          <a href="events.html" class="footer-link">Badminton Open</a>
+          <a href="events.html" class="footer-link">Athletic Meet</a>
+          <a href="events.html" class="footer-link">Blitz Chess</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Bharathidasan Institute of Management (BIM)<br>MHD Campus, BHEL Trichy Complex,<br>Tiruchirappalli - 620014, Tamil Nadu, India.</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>sports@bim.edu</span>
+        </div>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 BIM Sports Committee. All rights reserved. Built as a premium static showcase website.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <a href="#" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></a>
+
+  <!-- JavaScript Interaction Scripts -->
+  <script src="assets/js/premium.js"></script>
+
+  <!-- Spin animations inline style fallback -->
+  <style>
+    @keyframes spin-clockwise {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spin-counter-clockwise {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(-360deg); }
+    }
+  </style>
+</body>
+</html>
